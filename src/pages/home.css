@@ -1,0 +1,47 @@
+.container {
+    /* background: blue; */
+    display: flex;
+    width: 100%;
+   
+}
+
+.hero-section {
+    width: 100%;
+    position: relative;
+    display: flex;
+    height: 100dvh;
+    /* background: rgb(114, 76, 76); */
+     .hero-title, .hero-image{
+        position: absolute;
+        height: 90dvh;
+        width: 100%;
+        bottom:0;
+        left: 50%;
+        right: 50%;
+     }
+    .hero-title {
+        width: 100%;
+        padding: 2rem;
+
+        h1 {
+            margin-bottom: 2rem;
+            color: var(--color-red);
+        }
+        h3{
+            color: var(--color-green);
+        }
+
+    }
+
+    .hero-image,
+    img {
+
+        /* height: 20rem; */
+        width: 30rem;
+
+        img {
+            filter: drop-shadow(-2px 2px 7px var(--color-green));
+            width: 100%;
+        }
+    }
+}
