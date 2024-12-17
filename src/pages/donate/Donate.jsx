@@ -1,9 +1,12 @@
-import React from 'react'
+import Footer from '../footer/Footer';
+import './donate.css';
 
 export default function Donate() {
   return (
-    <div>
-      this donate
+    <>
+    <div className='donate'>
+      
     </div>
+    </>
   )
 }

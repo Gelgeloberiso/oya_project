@@ -1,0 +1,48 @@
+.faq {
+    display: flex;
+    max-width: 100dvw;
+    justify-content: center;
+    align-items: center;
+}
+
+.accordion {
+    max-width: 500px;
+
+}
+
+.item {
+    background: #f5f5f5;
+   
+    margin: .3rem;
+}
+
+.item:first-child {
+    border-radius: 15px 15px 0 0;
+}
+
+.item:last-child {
+    border-radius: 0 0 15px 15px;
+}
+
+.title{
+    background: rgb(197, 194, 194);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem 0;
+    cursor: pointer;
+    span{
+        font-weight: 800;
+    }
+}
+.content{
+    max-height: 0;
+    overflow: hidden;
+    transition: all .5s ease-out;
+}
+.content.show{
+
+    padding: 1rem;
+    max-height: 999px;
+    transition: all .5s ease-in;
+}

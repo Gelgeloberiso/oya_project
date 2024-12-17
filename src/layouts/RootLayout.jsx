@@ -1,77 +1,56 @@
 import { Outlet, NavLink } from "react-router-dom";
 import { useState } from "react";
+import './rootlayout.css';
+import Footer from "../pages/footer/Footer";
 
-// function Toggler() {
-//   const [isOn, setIsOn] = useState(false);
-
-//   const toggle = () => {
-//     setIsOn(!isOn);
-//   };
-// }
 
 export default function RootLayout() {
-  // const [isToggled, setToggled] = useState(false);
 
-  // const toggle = () => {
-  //   setToggled(!isToggled);
-  // };
-  // const buttonStyle = {
-  //   backgroundColor: isToggled ? 'blue' : 'red',
-  //   color: isToggled ? 'white' : 'black',
-  //   padding: '10px 20px',
-  //   border: 'none',
-  //   borderRadius: '5px',
-  //   cursor: 'pointer',
-  // };
-
-  // const [isToggled, setIsToggled] = useState(false);
-
-  // const toggle = () => {
-  //   setIsToggled(!isToggled);
-
-  const [isNavOpen, setIsNavOpen] = useState(false);
-
-  const toggleNav = () => {
-    setIsNavOpen(!isNavOpen);
-
-  };
+  const [Toggle, showMenu] = useState(false);
 
   return (
     <div className="root-layout">
       <header>
         <nav>
+          <div className="nav-header">
+            <div className="addres">
+              <p><span>Icon</span> Mesqel Square, Finifine</p>
+              <p><span>Icon</span> info@oromiayouthas.org</p>
+              <p><span>Icon</span> +251115430430</p>
 
-          <button className="navbar-toggler" onClick={toggleNav}>
-            ☰
-          </button>
-          <ul className={`navbar-menu ${isNavOpen ? 'open' : ''}`}>
-            <li>Home</li>
-            <li>About</li>
-            <li>Contact</li>
-          </ul>
+            </div>
+            <div className="social-media">
+              <ul>
+                <li>tw</li>
+                <li>fb</li>
+                <li>ig</li>
+                <li>li</li>
+                <li>tg</li>
+              </ul>
+            </div>
+          </div>
+          <div className={Toggle ? " nav-menu show" : "nav-menu"}>
+            <div className="company-name-logo"><h1>OYA</h1></div>
+            <div className="nav-link">
+              <NavLink to="/" onClick={() => showMenu(!Toggle)}>Home</NavLink>
+              <NavLink to="about" onClick={() => showMenu(!Toggle)}>About</NavLink>
+              <NavLink to="news" onClick={() => showMenu(!Toggle)}>News</NavLink>
+              <NavLink to="donate" onClick={() => showMenu(!Toggle)}>Donate</NavLink>
+              <NavLink to="gallery" onClick={() => showMenu(!Toggle)}>Gallery</NavLink>
+              <NavLink to="join-us" onClick={() => showMenu(!Toggle)}>Join Us</NavLink>
 
-          {/* <h1>WDO</h1>
-          <NavLink to="/">Home</NavLink>
-          <NavLink to="about">About</NavLink>
-          <NavLink to="news">News</NavLink>
-          <NavLink to="donate">Donate</NavLink>
-          <NavLink to="gallery">Gallery</NavLink>
-          <NavLink to="join-us">Join Us</NavLink> */}
-          {/* <button style={buttonStyle} onClick={toggle}>
-            Toggle
-          </button> */}
-          {/* 
-          <button
-            className={`toggle-button ${isToggled ? 'toggled' : 'not-toggled'}`}
-            onClick={toggle}
-          >
-            
-          </button> */}
+            </div>
+            <button className="open-close-btn" onClick={() => showMenu(!Toggle)}>
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+
         </nav>
       </header>
       <main>
         <Outlet />
       </main>
+      <Footer />
     </div>
   )
 }

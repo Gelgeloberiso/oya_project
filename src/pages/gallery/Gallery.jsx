@@ -1,9 +1,12 @@
 import React from 'react'
+import GalleryData from '../GalleryData'
 
 const Gallery = () => {
   return (
-    <div>
-      <p>Lorem ipsum dolor sit amet.</p>
+    <div className='gallery'>
+
+
+      
     </div>
   )
 }
