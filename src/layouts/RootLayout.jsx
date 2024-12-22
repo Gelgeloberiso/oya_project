@@ -14,18 +14,17 @@ export default function RootLayout() {
         <nav>
           <div className="nav-header">
             <div className="addres">
-              <p><span>Icon</span> Mesqel Square, Finifine</p>
-              <p><span>Icon</span> info@oromiayouthas.org</p>
-              <p><span>Icon</span> +251115430430</p>
+              <p><span><i class='bx bxs-location-plus'></i></span> Mesqel Square, Finifine</p>
+              <p><span><i class='bx bxs-envelope' ></i></span> info@oromiayouthas.org</p>
+              <p><span><i class='bx bxs-phone'></i></span> +251115430430</p>
 
             </div>
             <div className="social-media">
               <ul>
-                <li>tw</li>
-                <li>fb</li>
-                <li>ig</li>
-                <li>li</li>
-                <li>tg</li>
+                <li><a href="#"> <i class='bx bxl-facebook-circle'></i></a></li>
+                <li><a href="#"> <i class='bx bxl-instagram-alt'></i></a></li>
+                <li><a href="#"> <i class='bx bxl-twitter'></i></a></li>
+                <li><a href="#"> <i class='bx bxl-whatsapp'></i></a></li>
               </ul>
             </div>
           </div>

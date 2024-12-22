@@ -12,6 +12,7 @@ import About from './pages/About'
 import News from './pages/news/News'
 import Gallery from './pages/gallery/Gallery'
 import Events from './pages/news/Events'
+// import partners from './data/partners'
 
 // layouts
 import RootLayout from './layouts/RootLayout';

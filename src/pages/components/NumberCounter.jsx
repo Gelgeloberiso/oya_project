@@ -11,7 +11,7 @@ const NumberCounter = () => {
                 onExit={() => setCounterState(false)}>
                 <div className="grid grid-cols-4 text-center px-20 pt-5">
                     <div className=''>
-                        <h2 className='text-5xl font-bold text-[#262626] overflow-hidden'>
+                        <h2 className='text-5xl font-bold overflow-hidden'>
                             {counterState &&
                                 <CountUp
                                     start={0}
@@ -19,11 +19,11 @@ const NumberCounter = () => {
                                     duration={5.75}
                                 </CountUp>}
                         </h2>
-                        <p className='py-2 text-2xl text-[#595959] font-medium'>Zone</p>
+                        <p className='py-2 text-2xl  font-medium'>Zone</p>
                     </div>
 
                     <div>
-                        <h2 className='text-5xl font-bold text-[#262626] overflow-hidden'>
+                        <h2 className='text-5xl font-bold  overflow-hidden'>
                             {
                                 counterState &&
                                 <CountUp
@@ -32,33 +32,33 @@ const NumberCounter = () => {
                                     duration={5.75}
                                 </CountUp>}
                         </h2>
-                        <p className='py-2 text-2xl text-[#595959] font-medium'>Wereda</p>
+                        <p className='py-2 text-2xl  font-medium'>Wereda</p>
                     </div>
 
                     <div className=''>
-                        <h2 className='text-5xl font-bold text-[#262626] overflow-hidden'>
-                          {
-                            counterState &&
-                            <CountUp
-                                start={0}
-                                end={7252}>
-                                duration={5.75}
-                            </CountUp>}
+                        <h2 className='text-5xl font-bold  overflow-hidden'>
+                            {
+                                counterState &&
+                                <CountUp
+                                    start={0}
+                                    end={7252}>
+                                    duration={5.75}
+                                </CountUp>}
                         </h2>
-                        <p className='py-2 text-2xl text-[#595959] font-medium'>Kebele</p>
+                        <p className='py-2 text-2xl  font-medium'>Kebele</p>
                     </div>
 
                     <div>
-                        <h2 className='text-5xl font-bold text-[#262626] overflow-hidden'>
-                          { 
-                          counterState &&
-                            <CountUp
-                                start={1000}
-                                end={1672060}>
-                                duration={2.75}
-                            </CountUp>}
+                        <h2 className='text-5xl font-bold  overflow-hidden'>
+                            {
+                                counterState &&
+                                <CountUp
+                                    start={0}
+                                    end={1672060}>
+                                    duration={2.75}
+                                </CountUp>}
                         </h2>
-                        <p className='py-2 text-2xl text-[#595959] font-medium overflow-hidden'>Youth Group</p>
+                        <p className='py-2 text-2xl  font-medium overflow-hidden'>Members</p>
                     </div>
                 </div>
             </ScrollTrigger>

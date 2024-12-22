@@ -55,9 +55,10 @@ const Footer = () => {
 
           <div className="social-media">
             <ul>
-              <li>fb</li>
-              <li>x</li>
-              <li>ln</li>
+              <li><a href="#"> <i class='bx bxl-facebook-circle'></i></a></li>
+              <li><a href="#"> <i class='bx bxl-instagram-alt'></i></a></li>
+              <li><a href="#"> <i class='bx bxl-twitter'></i></a></li>
+              <li><a href="#"> <i class='bx bxl-whatsapp'></i></a></li>
             </ul>
           </div>
 

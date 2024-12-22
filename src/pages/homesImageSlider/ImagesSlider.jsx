@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import image1 from './../../../src/assets/images/image-1.jpeg';
-import image2 from './../../../src/assets/images/image-2.png';
-import image3 from './../../../src/assets/images/image-3.jpg';
-import image4 from './../../../src/assets/images/image-4.jpg';
+import image1 from './../../../src/assets/images/photo-1.jpg';
+import image2 from './../../../src/assets/images/photo-2.jpg';
+import image3 from './../../../src/assets/images/photo-3.jpg';
+import image4 from './../../../src/assets/images/photo-4.jpg';
 
 const Images = [image1, image2, image3, image4];
 export const ImagesSlider = () => {
@@ -38,11 +38,10 @@ export const ImagesSlider = () => {
                         <h3>Oromia Youth Association</h3>
                         <div className="social-media">
                             <ul>
-                                <li>facebook</li>
-                                <li>Instagram</li>
-                                <li>X</li>
-                                <li>Linkden</li>
-                                <li>Telegram</li>
+                                <li><a href="#"> <i class='bx bxl-facebook-circle'></i></a></li>
+                                <li><a href="#"> <i class='bx bxl-instagram-alt'></i></a></li>
+                                <li><a href="#"> <i class='bx bxl-twitter'></i></a></li>
+                                <li><a href="#"> <i class='bx bxl-whatsapp'></i></a></li>
                             </ul>
                         </div>
                         <div className="cta-btn">
