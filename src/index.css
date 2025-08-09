@@ -2,7 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
+
 /* import url('https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css'); */
+
 
 :root {
   /* FONTS */
@@ -76,9 +78,11 @@ body {
   padding: 0;
 }
 
-
+.btn{
+  cursor: pointer;
+}
 button {
-  /* width: 60px; */
+ 
   height: 40px;
   display: flex;
   background: transparent;
@@ -87,7 +91,6 @@ button {
   justify-content: space-evenly;
   transition: all ease 500ms;
 
-  /* display: none; */
   span {
     width: 30px;
     height: 3px;
@@ -99,13 +102,15 @@ button:hover {
   background: var(--color-blue-2);
 }
 
-.bx {
+.bx,
+.fa-brands {
   transition: all ease 500ms;
 }
 
-.bx:hover {
+.bx:hover,
+.fa-brands:hover {
   color: var(--color-red-3);
-  transform: scale(1.35) rotate(-3deg);
+  transform: scale(1.11) rotate(-3deg);
 }
 
 header nav a {
@@ -117,6 +122,6 @@ header nav a.active {
   transition: .5s ease-in-out;
 }
 
-.news-layout{
+.news-layout {
   margin: 1rem auto;
 }

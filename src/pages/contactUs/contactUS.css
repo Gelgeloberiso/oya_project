@@ -1,0 +1,42 @@
+.contactUs{
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--color-blue-2);
+    
+    gap: 3rem;
+
+    ul{
+        display: block;
+    }
+
+    .right{
+        border-radius: 5px;
+        box-shadow: -5px 5px 5px;
+
+
+        iframe{
+            min-width:600px;
+            height: 450px;
+        }
+    }
+}
+
+@media (max-width: 768px){
+    .contactUs{
+        flex-direction: column;
+
+
+        .right{
+            border-radius: 2px;
+            box-shadow: -2px 2px 2px;
+    
+    
+            iframe{
+                min-width:100dvw;
+                
+            }
+        }
+    }
+}

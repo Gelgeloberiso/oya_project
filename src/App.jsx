@@ -1,8 +1,8 @@
 
 import {
-  createBrowserRouter, 
+  createBrowserRouter,
   createRoutesFromElements,
-  Route, 
+  Route,
   RouterProvider
 } from 'react-router-dom'
 
@@ -19,6 +19,7 @@ import RootLayout from './layouts/RootLayout';
 import NewsLayout from './layouts/NewsLayout'
 import Donate from './pages/donate/Donate'
 import JoinUs from './pages/join-us/JoinUs'
+import { ContactUs } from './pages/contactUs/ContactUs'
 
 
 const router = createBrowserRouter(
@@ -26,12 +27,14 @@ const router = createBrowserRouter(
     <Route path="/" element={<RootLayout />}>
       <Route index element={<Home />} />
       <Route path="about" element={<About />} />
-      <Route path='gallery' element={<Gallery/>}/>
-      <Route path="news" element={<NewsLayout/>}>
+      <Route path='gallery' element={<Gallery />} />
+      <Route path="news" element={<News />} />
+      <Route path='contact-us' element={<ContactUs />} />
+      {/* <Route path="news" element={<NewsLayout/>}>
         <Route path="news" element={<News />} />
         <Route path="events" element={<Events />} />
-      </Route>
-      <Route path='donate' element={<Donate />}/>
+      </Route> */}
+      <Route path='donate' element={<Donate />} />
       <Route path='join-us' element={<JoinUs />} />
     </Route>
   )

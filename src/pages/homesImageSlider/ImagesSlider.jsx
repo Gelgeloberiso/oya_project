@@ -3,6 +3,9 @@ import image1 from './../../../src/assets/images/photo-1.jpg';
 import image2 from './../../../src/assets/images/photo-2.jpg';
 import image3 from './../../../src/assets/images/photo-3.jpg';
 import image4 from './../../../src/assets/images/photo-4.jpg';
+import { Link } from 'react-router-dom';
+import SocialMedias from '../components/SocialMedias';
+
 
 const Images = [image1, image2, image3, image4];
 export const ImagesSlider = () => {
@@ -24,10 +27,7 @@ export const ImagesSlider = () => {
         goToNext();
         clearInterval(autoSlider);
     }, 3000);
-
-
-
-    // clearInterval(autoSlider);
+    
     return (
 
         <div className='hero-section'>
@@ -36,17 +36,11 @@ export const ImagesSlider = () => {
                     <div className="left">
                         <h1>OYA</h1>
                         <h3>Oromia Youth Association</h3>
-                        <div className="social-media">
-                            <ul>
-                                <li><a href="#"> <i class='bx bxl-facebook-circle'></i></a></li>
-                                <li><a href="#"> <i class='bx bxl-instagram-alt'></i></a></li>
-                                <li><a href="#"> <i class='bx bxl-twitter'></i></a></li>
-                                <li><a href="#"> <i class='bx bxl-whatsapp'></i></a></li>
-                            </ul>
-                        </div>
+                       <SocialMedias />
                         <div className="cta-btn">
-                            <button className='btn contact-btn'>Contact Us</button>
-                            <button className='btn join-us-btn'>Join Us</button>
+                            <Link className='btn contact-btn' to="contact-us">Contact Us</Link>
+                            {/* <Link className='btn join-us-btn' to="join-us">Join US</Link> */}
+                            <a href='https://docs.google.com/forms/d/e/1FAIpQLSeMFKYLHLUKshFnKfLWRZYb3MzJJf8sPcm1oo-Gasi8agMMBQ/viewform?usp=sharing' className='btn join-us-btn' to="join-us">Join US</a>
                         </div>
 
                     </div>

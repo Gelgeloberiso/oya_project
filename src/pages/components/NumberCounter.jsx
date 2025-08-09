@@ -5,25 +5,36 @@ import ScrollTrigger from 'react-scroll-trigger';
 const NumberCounter = () => {
     const [counterState, setCounterState] = useState(false)
     return (
-        <div className='px-40 py-12'>
+        
+        <div className='lg:px-40 md:px-20 sm:px-5 lg:py-12 md:py-5 sm:py-30'>
             <ScrollTrigger
                 onEnter={() => setCounterState(true)}
                 onExit={() => setCounterState(false)}>
-                <div className="grid grid-cols-4 text-center px-20 pt-5">
-                    <div className=''>
-                        <h2 className='text-5xl font-bold overflow-hidden'>
+                <div className="grid lg:gap-1.5  justify-center items-center lg:grid-cols-5 md:grid-cols-2 sm:grid-cols-4 text-center sm:px-0">
+                    <div className='m-2 w-auto'>
+                        <h2 className='text-4xl font-bold overflow-hidden'>
                             {counterState &&
                                 <CountUp
                                     start={0}
-                                    end={23}>
-                                    duration={5.75}
+                                    end={21}>
+                                    duration={2.75}
                                 </CountUp>}
                         </h2>
                         <p className='py-2 text-2xl  font-medium'>Zone</p>
                     </div>
-
+                    <div className='m-2 w-auto'>
+                        <h2 className='text-4xl font-bold overflow-hidden'>
+                            {counterState &&
+                                <CountUp
+                                    start={0}
+                                    end={23}>
+                                    duration={2.75}
+                                </CountUp>}
+                        </h2>
+                        <p className='py-2 text-2xl  font-medium'>Town</p>
+                    </div>
                     <div>
-                        <h2 className='text-5xl font-bold  overflow-hidden'>
+                        <h2 className='text-4xl font-bold  overflow-hidden'>
                             {
                                 counterState &&
                                 <CountUp
@@ -36,7 +47,7 @@ const NumberCounter = () => {
                     </div>
 
                     <div className=''>
-                        <h2 className='text-5xl font-bold  overflow-hidden'>
+                        <h2 className='text-4xl font-bold  overflow-hidden'>
                             {
                                 counterState &&
                                 <CountUp
@@ -49,7 +60,7 @@ const NumberCounter = () => {
                     </div>
 
                     <div>
-                        <h2 className='text-5xl font-bold  overflow-hidden'>
+                        <h2 className='text-4xl font-bold  overflow-hidden'>
                             {
                                 counterState &&
                                 <CountUp
